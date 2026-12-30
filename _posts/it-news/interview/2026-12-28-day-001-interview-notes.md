@@ -9,7 +9,7 @@ tags: [AI, RAG, 공기업, 전산직, 직무면접, PT면접, 토론면접]
 >
 > 핵심 질문: 공공기관에서 생성형 AI를 도입할 때 신뢰성·보안·업무 연속성을 어떻게 확보할 것인가?
 
-> **사전 학습** · [IT 시사 Day 001 — 공공부문 AI 서비스 1,118건, 검색 증강 생성(RAG)이 주목받는 이유]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %})
+> **사전 학습** · [IT 시사 Day 001 — 공공부문 AI 서비스 1,118건, 검색 증강 생성(RAG)이 주목받는 이유]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %})
 
 ## 학습 순서
 
@@ -20,9 +20,9 @@ tags: [AI, RAG, 공기업, 전산직, 직무면접, PT면접, 토론면접]
 
 ### 1.1 이슈의 핵심 사실
 
-[전수조사 결과]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#issue)와 [코레일·영국 정부의 적용 사례]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#cases)를 읽고, 공공기관에서 문서 검색에 AI를 활용하는 이유를 30초 안에 설명해 보자.
+[전수조사 결과]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#issue)와 [코레일·영국 정부의 적용 사례]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#cases)를 읽고, 공공기관에서 문서 검색에 AI를 활용하는 이유를 30초 안에 설명해 보자.
 
-**면접에서 기억할 핵심 수치** <a href="{% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-1">[1]</a><a href="{% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-2">[2]</a>
+**면접에서 기억할 핵심 수치** <a href="{% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-1">[1]</a><a href="{% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-2">[2]</a>
 
 | 구분 | 수치 |
 | --- | ---: |
@@ -35,11 +35,11 @@ tags: [AI, RAG, 공기업, 전산직, 직무면접, PT면접, 토론면접]
 
 - 서비스 건수만으로 생산성이 향상됐다고 단정할 수 없다.
 - 1,118건이 모두 생성형 AI나 RAG 기반 서비스인 것은 아니다.
-- 행안부의 RAG 우선 검토 권고가 모든 서비스에 RAG를 적용하라는 뜻은 아니다. <a href="{% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-3">[3]</a>
+- 행안부의 RAG 우선 검토 권고가 모든 서비스에 RAG를 적용하라는 뜻은 아니다. <a href="{% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-3">[3]</a>
 
 ### 1.2 LLM과 RAG의 동작 원리
 
-[LLM과 RAG의 기본 개념]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#rag)을 복습한 뒤, 아래 그림을 가리고 문서 색인과 질의 처리 과정을 각각 설명해 보자.
+[LLM과 RAG의 기본 개념]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#rag)을 복습한 뒤, 아래 그림을 가리고 문서 색인과 질의 처리 과정을 각각 설명해 보자.
 
 **전공 꼬리질문** · Transformer의 자기 주의(Self-Attention)와 RAG의 문서 검색은 어떻게 다른가?
 
@@ -86,7 +86,7 @@ tags: [AI, RAG, 공기업, 전산직, 직무면접, PT면접, 토론면접]
 
 ### 1.4 기술적 문제와 대응
 
-> [IT 시사 Day 001 — RAG의 장점과 한계]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#limits)
+> [IT 시사 Day 001 — RAG의 장점과 한계]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#limits)
 
 | 문제 | 원인 | 대응 |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ tags: [AI, RAG, 공기업, 전산직, 직무면접, PT면접, 토론면접]
 | 모델 API 장애 | 타임아웃, 과부하, 한도 초과 | 시간 제한, 제한적 재시도, 회로 차단, 원문 검색 대체 |
 | 비용 상승 | 긴 문맥, 중복 호출, 색인 증가 | 토큰·문맥 상한, 권한 고려 캐시, 비용 모니터링 |
 
-OWASP는 RAG나 파인튜닝만으로 프롬프트 인젝션 취약점을 완전히 해결하지 못한다고 설명한다. <a href="#ref-9">[9]</a> NIST의 생성형 AI 위험관리 프로파일 역시 신뢰성 및 위험관리를 서비스 수명주기 전반의 과제로 다룬다. <a href="{% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-8">[8]</a>
+OWASP는 RAG나 파인튜닝만으로 프롬프트 인젝션 취약점을 완전히 해결하지 못한다고 설명한다. <a href="#ref-9">[9]</a> NIST의 생성형 AI 위험관리 프로파일 역시 신뢰성 및 위험관리를 서비스 수명주기 전반의 과제로 다룬다. <a href="{% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-8">[8]</a>
 
 ### 1.5 전산 전공 연결
 
@@ -113,7 +113,7 @@ OWASP는 RAG나 파인튜닝만으로 프롬프트 인젝션 취약점을 완전
 
 ### 1.6 성능·품질 지표
 
-> [IT 시사 Day 001 — 검색·생성 품질과 운영 지표]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#operations)
+> [IT 시사 Day 001 — 검색·생성 품질과 운영 지표]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#operations)
 
 - Recall@k: 관련 문서 가운데 상위 k개 검색 결과에서 찾은 비율. Precision@k는 상위 k개 중 관련 문서의 비율이다.
 - 답변 정확률: 정답이 검증된 질의 중 올바르게 답한 비율. 문서 검색 평가와 별도로 측정한다.
@@ -123,7 +123,7 @@ OWASP는 RAG나 파인튜닝만으로 프롬프트 인젝션 취약점을 완전
 
 ## 2. 공기업 및 공공기관 적용 방안
 
-> [IT 시사 Day 001 — 코레일과 영국 정부의 실제 적용 사례]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#cases)
+> [IT 시사 Day 001 — 코레일과 영국 정부의 실제 적용 사례]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#cases)
 
 다음은 공공기관의 실제 구축 사실이 아닌 **학습용 적용 제안**이다.
 
@@ -147,7 +147,7 @@ OWASP는 RAG나 파인튜닝만으로 프롬프트 인젝션 취약점을 완전
 | 3. 시범 운영 | 일부 부서에서 실사용, 비용과 지연 관찰, 장애 훈련 | 업무 개선·품질·보안 기준 종합 충족 |
 | 4. 확대 운영 | 문서 갱신 자동화, 모니터링, 변경관리 및 교육 | 정기 평가, 서비스 연속성, 운영 인력 확보 |
 
-**비용과 정책:** 모델 토큰, 임베딩, 검색 저장소, 인프라, 데이터 정비, 운영 인력, 보안 점검을 포함한 총소유비용(TCO)을 고려한다. 범정부 AI 공통기반, 자체 구축, 승인된 외부 서비스는 해당 기관의 정책, 보안 등급, 계약상 데이터 처리 조건 및 SLA를 검토하여 선택한다. <a href="{% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-3">[3]</a> 실제 절감액은 실증 전 확정하지 않는다.
+**비용과 정책:** 모델 토큰, 임베딩, 검색 저장소, 인프라, 데이터 정비, 운영 인력, 보안 점검을 포함한 총소유비용(TCO)을 고려한다. 범정부 AI 공통기반, 자체 구축, 승인된 외부 서비스는 해당 기관의 정책, 보안 등급, 계약상 데이터 처리 조건 및 SLA를 검토하여 선택한다. <a href="{% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#ref-3">[3]</a> 실제 절감액은 실증 전 확정하지 않는다.
 
 **성과 측정:** 처리시간 변화, 출처·답변 정확도, 정상 질의에 대한 응답률, 무권한 접근 차단 시험, 이용 만족도, 건당 비용, p95 지연, 장애 시 필수 업무 수행 여부. 보안과 안전 기준은 업무 효율 성과로 상쇄하지 않는다.
 
@@ -356,7 +356,7 @@ RAG는 실행 시 정보를 검색해 모델의 입력으로 전달하는 방식
 
 ## 주요 참고 출처
 
-[IT 시사 Day 001의 참고 자료 1~8]({% post_url it-news/it-시사/2026-12-28-day-001-rag-and-public-sector-ai %}#sources)에서 행안부 조사와 가이드, RAG 논문, 국내외 도입 사례, NIST 지침을 확인할 수 있다.
+[IT 시사 Day 001의 참고 자료 1~8]({% post_url it-news/insight/2026-12-28-day-001-rag-and-public-sector-ai %}#sources)에서 행안부 조사와 가이드, RAG 논문, 국내외 도입 사례, NIST 지침을 확인할 수 있다.
 
 <ol start="9" markdown="1">
 <li markdown="span">[LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/){: #ref-9} — OWASP GenAI Security Project, 2025판.</li>

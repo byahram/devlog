@@ -1,14 +1,14 @@
 ---
 title: "공공부문 AI 서비스 1,118건, 검색 증강 생성(RAG)이 주목받는 이유"
 date: 2026-12-28
-categories: [Daily IT, AI]
+categories: [IT News, IT 시사]
 tags: [인공지능, 생성형AI, RAG, LLM, 벡터검색, 정보보안, 데이터거버넌스]
 description: "공공부문 AI 활용 실태조사를 출발점으로 RAG의 검색·생성 구조, 실제 적용 사례와 정확성·보안·운영 과제를 분석합니다."
 ---
 
 > **Day 001 | 2026년 12월 28일 | AI 및 인공지능**
 
-> **면접 연습** · [Day 001 공공부문 AI와 RAG 면접 대비]({% post_url it-news/면접대비/2026-12-28-day-001-interview-notes-revised (1) %})에서 직무 질문, PT 발표와 토론을 연습해 보세요.
+> **면접 연습** · [Day 001 공공부문 AI와 RAG 면접 대비]({% post_url it-news/interview/2026-12-28-day-001-interview-notes %})에서 직무 질문, PT 발표와 토론을 연습해 보세요.
 
 ## 핵심 요약
 
