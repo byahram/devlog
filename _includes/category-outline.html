@@ -1,0 +1,14 @@
+{% for name in site.data.category_order.top %}
+  <section class="card categories">
+    <div class="card-header">
+      <i class="far fa-folder fa-fw me-2" aria-hidden="true"></i>{{ name | escape }}
+    </div>
+    {% if site.data.category_order.sub[name] %}
+      <ul class="list-group list-group-flush">
+        {% for child in site.data.category_order.sub[name] %}
+          <li class="list-group-item ps-5">{{ child | escape }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </section>
+{% endfor %}

@@ -2,6 +2,10 @@
 layout: page
 # All the Categories of posts
 ---
+{% if site.exclude contains "_posts" %}
+  {% include category-outline.html %}
+{% else %}
+
 
 {% include lang.html %}
 
@@ -176,3 +180,4 @@ layout: page
     {% assign group_index = group_index | plus: 1 %}
   {% endif %}
 {% endfor %}
+{% endif %}
